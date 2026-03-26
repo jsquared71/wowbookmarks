@@ -1,0 +1,9 @@
+## Interface: 120001
+## Title: WoWBookmarks
+## Notes: Bookmark NPC and player locations for easy reference.
+## Author: You
+## Version: 1.0.0
+## SavedVariables: WoWBookmarksDB
+## SavedVariablesPerCharacter: WoWBookmarksCharDB
+
+WoWBookmarks.lua
